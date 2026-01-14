@@ -1,0 +1,32 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  background: #0b1220;
+  color: #e6eef8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.game-container {
+  text-align: center;
+}
+canvas {
+  background: linear-gradient(180deg, #08101a, #051018);
+  border: 2px solid #2b6bff33;
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  cursor: none;
+}
+.controls {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #bcd6ff;
+  max-width: 900px;
+}
